@@ -1,9 +1,9 @@
 import { useState } from 'react'
 import css from './App.module.css'
-import CafeInfo from "../cafeInfo/CafeInfo"
+import CafeInfo from "../CafeInfo/CafeInfo"
 import Notification from '../Notification/Notification'
-import VoteOptions from "../voteOptions/VoteOptions"
-import VoteStats from "../voteStats/VoteStats"
+import VoteOptions from "../VoteOptions/VoteOptions"
+import VoteStats from "../VoteStats/VoteStats"
 import type { Votes, VoteType } from '../../types/votes'
 
 function App() {
